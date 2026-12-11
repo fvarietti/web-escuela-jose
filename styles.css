@@ -93,10 +93,10 @@ nav ul a[aria-current="page"]{background:var(--arena)}
 @media (max-width:760px){.hero{padding:4.5rem 0 4rem}.cabecera{padding:3rem 0 2.5rem}}
 @media (max-width:760px){.celeste{padding:5rem 0}}
 
-/* Separador de loto */
-.divisor{display:flex;align-items:center;gap:1.1rem;width:min(520px,100% - 2.5rem);margin:1.2rem auto 0;color:#6F8798;opacity:.6}
-.divisor::before,.divisor::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,currentColor)}
-.divisor::after{background:linear-gradient(270deg,transparent,currentColor)}
+/* Separador de loto, con puntos suaves a cada lado */
+.divisor{display:flex;align-items:center;justify-content:center;gap:.9rem;margin:1.2rem auto 0;color:#6F8798;opacity:.6}
+.divisor::before,.divisor::after{content:"";flex:none;width:66px;height:8px;background:radial-gradient(circle at 61px 4px,currentColor 2.1px,transparent 2.6px),radial-gradient(circle at 42px 4px,currentColor 1.6px,transparent 2.1px),radial-gradient(circle at 24px 4px,currentColor 1.1px,transparent 1.6px),radial-gradient(circle at 8px 4px,currentColor .7px,transparent 1.2px)}
+.divisor::after{transform:scaleX(-1)}
 .divisor img{width:40px;height:auto;flex:none}
 .cabecera + .divisor + section{padding-top:2.5rem}
 
@@ -108,3 +108,10 @@ nav ul a[aria-current="page"]{background:var(--arena)}
   .contacto{padding-bottom:calc(5rem + 210px)}
   .contacto::before{top:auto;width:100%;height:260px;-webkit-mask-image:linear-gradient(180deg,transparent,#000 60%);mask-image:linear-gradient(180deg,transparent,#000 60%)}
 }
+
+/* Cajas de vidrio */
+.vidrio{position:relative;max-width:660px;padding:1.9rem 2.1rem;border-radius:30px;background:linear-gradient(135deg,rgba(255,255,255,.46),rgba(255,255,255,.18));-webkit-backdrop-filter:blur(14px) saturate(1.5);backdrop-filter:blur(14px) saturate(1.5);border:1px solid rgba(255,255,255,.6);box-shadow:inset 0 1px 0 rgba(255,255,255,.75),inset 0 -1px 0 rgba(255,255,255,.2),0 10px 32px rgba(52,80,110,.10)}
+.vidrio::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(160deg,rgba(255,255,255,.4),rgba(255,255,255,0) 38%)}
+.vidrio>*{position:relative}
+.vidrio>:last-child{margin-bottom:0}
+@media (max-width:760px){.vidrio{padding:1.4rem 1.3rem;border-radius:24px}}

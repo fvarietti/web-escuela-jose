@@ -9,7 +9,6 @@ web-escuela-jose/
 ├── index.html              # Inicio: presentación, resumen de la escuela, actividades, últimos audios y contacto
 ├── sobre-la-escuela.html   # Texto completo sobre la escuela
 ├── audios.html             # Todos los audios (reproducir y descargar)
-├── recursos.html           # Materiales (vacía por ahora)
 ├── styles.css              # Estilos de todo el sitio (colores y tipografía en el bloque :root)
 ├── img/                    # Imágenes de fondo (cielo, montañas y loto)
 ├── audios/                 # Archivos MP3
@@ -33,7 +32,7 @@ Cada cambio guardado en `main` actualiza el sitio automáticamente.
 - **Textos de la escuela**: `sobre-la-escuela.html`. El resumen del inicio está en `index.html`, en `<section id="escuela">`.
 - **Actividades y contacto**: `index.html`, en `<section id="actividades">` y `<section id="contacto">`. Para una actividad nueva, copia una fila `<li class="fila">` y cambia el título (`<h3>`), el día y horario (`<small>`) y la descripción (`<p>`).
 - **Colores y tipografía**: `styles.css`.
-- **Separador de loto**: bloque `<div class="divisor">` (imagen `img/loto-separador.png`). Se puede copiar entre secciones; color y opacidad en `.divisor` de `styles.css`.
+- **Separador de loto**: bloque `<div class="divisor">` (imagen `img/loto-separador.png` con puntos a cada lado). Se puede copiar entre secciones; color y opacidad en `.divisor` de `styles.css`.
 - **Menú**: está repetido en cada página `.html`; si lo cambias, hazlo en todas.
 
 ### Agregar un audio
@@ -50,9 +49,9 @@ ffmpeg -i original.wav -ac 1 -b:a 64k charla-04.mp3
 
 Desde la web de GitHub se pueden subir archivos de hasta 25 MB; para más, usa GitHub Desktop o la terminal. GitHub Pages recomienda sitios de hasta 1 GB aproximadamente; si la colección crece mucho, conviene alojar los audios en otro servicio (por ejemplo Internet Archive) y enlazarlos.
 
-### Agregar recursos
+### Sumar la sección Recursos más adelante
 
-Edita `recursos.html`: reemplaza el mensaje `<p class="vacio">` por los contenidos.
+Por ahora no está publicada. Para agregarla: copia `audios.html` como `recursos.html`, cambia el título y el contenido, y añade `<li><a href="recursos.html">Recursos</a></li>` al menú de cada página.
 
 ### Google Maps e Instagram
 
