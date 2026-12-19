@@ -1,4 +1,4 @@
-# Escuela del Maestro José Montevideo
+# Escuela de Crecimiento Espiritual · Montevideo
 
 Sitio web estático de la Escuela de Crecimiento Espiritual. HTML y CSS puros: no necesita instalar nada ni compilar.
 
